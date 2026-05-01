@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 
-import Bg from './assets/Bg.png';
+import Bg from './assets/Bg.PNG';
 import Logo from './assets/Logo.png';
 
 import C1 from './assets/C1.PNG';
@@ -19,12 +19,12 @@ import C13 from './assets/C13.PNG';
 import C14 from './assets/C14.PNG';
 import C15 from './assets/C15.PNG';
 import C16 from './assets/C16.PNG';
-import C17 from './assets/C17.PNG';
-import C18 from './assets/C18.PNG';
-import C19 from './assets/C19.PNG';
-import C20 from './assets/C20.PNG';
-import C21 from './assets/C21.PNG';
-import C22 from './assets/C22.PNG';
+import C17 from './assets/C17.png';
+import C18 from './assets/C18.png';
+import C19 from './assets/C19.png';
+import C20 from './assets/C20.png';
+import C21 from './assets/C21.png';
+import C22 from './assets/C22.png';
 
 import Ctrl1 from './assets/Ctrl1.png';
 import Ctrl2 from './assets/Ctrl2.png';
